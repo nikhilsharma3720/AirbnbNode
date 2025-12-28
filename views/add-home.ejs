@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Home</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 50px;
+        }
+        form {
+            max-width: 400px;
+            margin: auto;
+        }
+        label {
+            display: block;
+            margin-bottom: 15px;
+            font-weight: bold;
+        }
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+        button {
+            padding: 10px 20px;
+            background-color: #FF5A5F;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover {
+            background-color: #e0484e;
+        }
+    </style>
+</head>
+<body>
+    <h1>Enter Your Details</h1>
+    <form method="POST" action="/host/add-home">
+        <label>
+            Home Name: 
+            <input type="text" name="homeName" required>
+        </label>
+        <label>
+            City: 
+            <input type="text" name="city" required>
+        </label>
+        <label>
+            Rating: 
+            <input type="number" name="rating" min="1" max="5" step="0.1" required>
+        </label>
+        <label>
+            Image URL: 
+            <input type="text" name="imageUrl" required>
+        </label>
+        <button type="submit">Submit</button>
+    </form>
+    
+</body>
+</html>
